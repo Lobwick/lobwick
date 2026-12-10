@@ -80,14 +80,14 @@ En parallèle, je m'intéresse aux **objets connectés** et à ce qu'ils peuvent
 
 <!-- FEED:START -->
 <pre>
+📻 <b>2026-12-08</b> Push sur <a href="https://github.com/newteamspecializedlille/newteamspecializedlille.github.io/commit/738df92df2a2a33bd5b77d4798b383b18e069242">newteamspecializedlille/newteamspecializedlille.github.io</a>
+🆕 <b>2026-12-08</b> Nouvelle branche/tag sur <a href="https://github.com/newteamspecializedlille/newteamspecializedlille.github.io">newteamspecializedlille/newteamspecializedlille.github.io</a>
+📻 <b>2026-12-08</b> Push sur <a href="https://github.com/newteamspecializedlille/newteamspecializedlille.github.io/commit/04a8fa848994a780fe19ac2d4075d9f3fc03b971">newteamspecializedlille/newteamspecializedlille.github.io</a>
 🆕 <b>2026-12-08</b> Nouvelle branche/tag sur <a href="https://github.com/newteamspecializedlille/newteamspecializedlille.github.io">newteamspecializedlille/newteamspecializedlille.github.io</a>
 🔀 <b>2026-12-08</b> PR opened — <a href="undefined">undefined</a> (newteamspecializedlille/newteamspecializedlille.github.io)
 🔀 <b>2026-12-08</b> PR merged — <a href="undefined">undefined</a> (newteamspecializedlille/newteamspecializedlille.github.io)
 🔀 <b>2026-12-08</b> PR opened — <a href="undefined">undefined</a> (newteamspecializedlille/newteamspecializedlille.github.io)
 📻 <b>2026-11-23</b> Push sur <a href="https://github.com/newteamspecializedlille/newteamspecializedlille.github.io/commit/eac5bfa4ee1a6f50fbc8f531359ff7d58be5a281">newteamspecializedlille/newteamspecializedlille.github.io</a>
-📻 <b>2026-11-23</b> Push sur <a href="https://github.com/newteamspecializedlille/newteamspecializedlille.github.io/commit/a3bc962a1621a9c23d182580da112daf32265e78">newteamspecializedlille/newteamspecializedlille.github.io</a>
-📻 <b>2026-11-20</b> Push sur <a href="https://github.com/newteamspecializedlille/newteamspecializedlille.github.io/commit/794a20397c4ff06e7e23f7add4f6e3dad004a816">newteamspecializedlille/newteamspecializedlille.github.io</a>
-📻 <b>2026-11-20</b> Push sur <a href="https://github.com/newteamspecializedlille/newteamspecializedlille.github.io/commit/3d02493c541f26b560078e7de4bb350d86cc3e71">newteamspecializedlille/newteamspecializedlille.github.io</a>
 </pre>
 <!-- FEED:END -->
 
